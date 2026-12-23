@@ -39,4 +39,4 @@ Apaixonado por programação e tecnologia desde os 14 anos, busco aprender conti
 ### 📫 Contato
 - **Localização:** Senador Salgado Filho – RS
 - **GitHub:** [github.com/mateushein](https://github.com/mateushein)
-- **E-mail:** [mateushhein@gmail.com]
+- **E-mail:** [mateushhein@gmail.com)
